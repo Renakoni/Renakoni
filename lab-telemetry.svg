@@ -17,50 +17,50 @@
   <rect x="22" y="20" width="8" height="8" rx="2" fill="var(--violet)"/><text x="42" y="30" class="ui" font-size="15" font-weight="750" fill="var(--ink)">LAB TELEMETRY</text>
   <text x="1142" y="30" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="var(--muted)"><tspan fill="var(--mint)">+21.6k</tspan><tspan> / </tspan><tspan fill="var(--coral)">-2.0k</tspan><tspan> / UTC+8</tspan></text><path d="M22 48h1122" stroke="var(--line)"/>
   <text x="32" y="77" class="mono" font-size="11" font-weight="750" fill="var(--muted)">7 DAY ENERGY TRACE</text>
-  <path d="M32 166h1102" stroke="var(--line)" stroke-dasharray="4 8"/><path d="M 58 166 L 58 166 C 87.2 166.0, 174.7 180.7, 233 166 C 291.3 151.3, 349.7 78.0, 408 78 C 466.3 78.0, 524.7 151.3, 583 166 C 641.3 180.7, 699.7 166.0, 758 166 C 816.3 166.0, 874.7 166.0, 933 166 C 991.3 166.0, 1078.8 166.0, 1108 166 L 1108 166 Z" fill="var(--mint)" opacity=".08"/><path d="M 58 166 L 58 166 C 87.2 166.0, 174.7 157.2, 233 166 C 291.3 174.8, 349.7 219.0, 408 219 C 466.3 219.0, 524.7 174.8, 583 166 C 641.3 157.2, 699.7 166.0, 758 166 C 816.3 166.0, 874.7 166.0, 933 166 C 991.3 166.0, 1078.8 166.0, 1108 166 L 1108 166 Z" fill="var(--coral)" opacity=".07"/>
-  <path d="M 58 166 C 87.2 166.0, 174.7 180.7, 233 166 C 291.3 151.3, 349.7 78.0, 408 78 C 466.3 78.0, 524.7 151.3, 583 166 C 641.3 180.7, 699.7 166.0, 758 166 C 816.3 166.0, 874.7 166.0, 933 166 C 991.3 166.0, 1078.8 166.0, 1108 166" class="trace" pathLength="1" stroke="var(--mint)" stroke-width="3"/><path d="M 58 166 C 87.2 166.0, 174.7 157.2, 233 166 C 291.3 174.8, 349.7 219.0, 408 219 C 466.3 219.0, 524.7 174.8, 583 166 C 641.3 157.2, 699.7 166.0, 758 166 C 816.3 166.0, 874.7 166.0, 933 166 C 991.3 166.0, 1078.8 166.0, 1108 166" class="trace" pathLength="1" stroke="var(--coral)" stroke-width="2" style="animation-delay:.12s"/>
+  <path d="M32 166h1102" stroke="var(--line)" stroke-dasharray="4 8"/><path d="M 58 166 L 58 166 C 87.2 151.3, 174.7 78.0, 233 78 C 291.3 78.0, 349.7 151.3, 408 166 C 466.3 180.7, 524.7 166.0, 583 166 C 641.3 166.0, 699.7 166.0, 758 166 C 816.3 166.0, 874.7 166.0, 933 166 C 991.3 166.0, 1078.8 166.0, 1108 166 L 1108 166 Z" fill="var(--mint)" opacity=".08"/><path d="M 58 166 L 58 166 C 87.2 174.8, 174.7 219.0, 233 219 C 291.3 219.0, 349.7 174.8, 408 166 C 466.3 157.2, 524.7 166.0, 583 166 C 641.3 166.0, 699.7 166.0, 758 166 C 816.3 166.0, 874.7 166.0, 933 166 C 991.3 166.0, 1078.8 166.0, 1108 166 L 1108 166 Z" fill="var(--coral)" opacity=".07"/>
+  <path d="M 58 166 C 87.2 151.3, 174.7 78.0, 233 78 C 291.3 78.0, 349.7 151.3, 408 166 C 466.3 180.7, 524.7 166.0, 583 166 C 641.3 166.0, 699.7 166.0, 758 166 C 816.3 166.0, 874.7 166.0, 933 166 C 991.3 166.0, 1078.8 166.0, 1108 166" class="trace" pathLength="1" stroke="var(--mint)" stroke-width="3"/><path d="M 58 166 C 87.2 174.8, 174.7 219.0, 233 219 C 291.3 219.0, 349.7 174.8, 408 166 C 466.3 157.2, 524.7 166.0, 583 166 C 641.3 166.0, 699.7 166.0, 758 166 C 816.3 166.0, 874.7 166.0, 933 166 C 991.3 166.0, 1078.8 166.0, 1108 166" class="trace" pathLength="1" stroke="var(--coral)" stroke-width="2" style="animation-delay:.12s"/>
   <g class="node" style="animation-delay:0.00s">
           <rect x="53" y="161" width="10" height="10" rx="2" transform="rotate(45 58 166)" fill="var(--mint)"/>
           <rect x="54" y="162" width="8" height="8" rx="2" transform="rotate(45 58 166)" fill="var(--coral)"/>
           <text x="58" y="154" text-anchor="middle" class="mono value add">+0</text>
           <text x="58" y="185" text-anchor="middle" class="mono value del">-0</text>
-          <text x="58" y="266" text-anchor="middle" class="mono date">12/13</text>
+          <text x="58" y="266" text-anchor="middle" class="mono date">12/14</text>
         </g><g class="node" style="animation-delay:0.08s">
-          <rect x="228" y="161" width="10" height="10" rx="2" transform="rotate(45 233 166)" fill="var(--mint)"/>
-          <rect x="229" y="162" width="8" height="8" rx="2" transform="rotate(45 233 166)" fill="var(--coral)"/>
-          <text x="233" y="154" text-anchor="middle" class="mono value add">+0</text>
-          <text x="233" y="185" text-anchor="middle" class="mono value del">-0</text>
-          <text x="233" y="266" text-anchor="middle" class="mono date">12/14</text>
+          <rect x="228" y="73" width="10" height="10" rx="2" transform="rotate(45 233 78)" fill="var(--mint)"/>
+          <rect x="229" y="215" width="8" height="8" rx="2" transform="rotate(45 233 219)" fill="var(--coral)"/>
+          <text x="233" y="66" text-anchor="middle" class="mono value add">+21.6k</text>
+          <text x="233" y="238" text-anchor="middle" class="mono value del">-2.0k</text>
+          <text x="233" y="266" text-anchor="middle" class="mono date">12/15</text>
         </g><g class="node" style="animation-delay:0.16s">
-          <rect x="403" y="73" width="10" height="10" rx="2" transform="rotate(45 408 78)" fill="var(--mint)"/>
-          <rect x="404" y="215" width="8" height="8" rx="2" transform="rotate(45 408 219)" fill="var(--coral)"/>
-          <text x="408" y="66" text-anchor="middle" class="mono value add">+21.6k</text>
-          <text x="408" y="238" text-anchor="middle" class="mono value del">-2.0k</text>
-          <text x="408" y="266" text-anchor="middle" class="mono date">12/15</text>
+          <rect x="403" y="161" width="10" height="10" rx="2" transform="rotate(45 408 166)" fill="var(--mint)"/>
+          <rect x="404" y="162" width="8" height="8" rx="2" transform="rotate(45 408 166)" fill="var(--coral)"/>
+          <text x="408" y="154" text-anchor="middle" class="mono value add">+0</text>
+          <text x="408" y="185" text-anchor="middle" class="mono value del">-0</text>
+          <text x="408" y="266" text-anchor="middle" class="mono date">12/16</text>
         </g><g class="node" style="animation-delay:0.24s">
           <rect x="578" y="161" width="10" height="10" rx="2" transform="rotate(45 583 166)" fill="var(--mint)"/>
           <rect x="579" y="162" width="8" height="8" rx="2" transform="rotate(45 583 166)" fill="var(--coral)"/>
           <text x="583" y="154" text-anchor="middle" class="mono value add">+0</text>
           <text x="583" y="185" text-anchor="middle" class="mono value del">-0</text>
-          <text x="583" y="266" text-anchor="middle" class="mono date">12/16</text>
+          <text x="583" y="266" text-anchor="middle" class="mono date">12/17</text>
         </g><g class="node" style="animation-delay:0.32s">
           <rect x="753" y="161" width="10" height="10" rx="2" transform="rotate(45 758 166)" fill="var(--mint)"/>
           <rect x="754" y="162" width="8" height="8" rx="2" transform="rotate(45 758 166)" fill="var(--coral)"/>
           <text x="758" y="154" text-anchor="middle" class="mono value add">+0</text>
           <text x="758" y="185" text-anchor="middle" class="mono value del">-0</text>
-          <text x="758" y="266" text-anchor="middle" class="mono date">12/17</text>
+          <text x="758" y="266" text-anchor="middle" class="mono date">12/18</text>
         </g><g class="node" style="animation-delay:0.40s">
           <rect x="928" y="161" width="10" height="10" rx="2" transform="rotate(45 933 166)" fill="var(--mint)"/>
           <rect x="929" y="162" width="8" height="8" rx="2" transform="rotate(45 933 166)" fill="var(--coral)"/>
           <text x="933" y="154" text-anchor="middle" class="mono value add">+0</text>
           <text x="933" y="185" text-anchor="middle" class="mono value del">-0</text>
-          <text x="933" y="266" text-anchor="middle" class="mono date">12/18</text>
+          <text x="933" y="266" text-anchor="middle" class="mono date">12/19</text>
         </g><g class="node" style="animation-delay:0.48s">
           <rect x="1103" y="161" width="10" height="10" rx="2" transform="rotate(45 1108 166)" fill="var(--mint)"/>
           <rect x="1104" y="162" width="8" height="8" rx="2" transform="rotate(45 1108 166)" fill="var(--coral)"/>
           <text x="1108" y="154" text-anchor="middle" class="mono value add">+0</text>
           <text x="1108" y="185" text-anchor="middle" class="mono value del">-0</text>
-          <text x="1108" y="266" text-anchor="middle" class="mono date">12/19</text>
+          <text x="1108" y="266" text-anchor="middle" class="mono date">12/20</text>
         </g><path d="M22 283h1122" stroke="var(--line)"/>
   <text x="32" y="313" class="mono" font-size="11" font-weight="750" fill="var(--muted)">LANGUAGE CONSTELLATION</text>
   <text x="1134" y="313" text-anchor="end" class="mono" font-size="10" font-weight="650" fill="var(--muted)">25 SIGNALS / 25.9 MB INDEXED</text>
